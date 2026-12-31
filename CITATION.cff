@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this version of Witmark Verifier when using the software, record format or examples."
+type: software
+title: Witmark Verifier
+version: "0.2.0"
+date-released: "2026-12-31"
+authors:
+  - family-names: Cary
+    given-names: Alexandra
+    website: "https://www.alexandracary.com/"
+    orcid: "https://orcid.org/0009-0008-2399-5510"
+repository-code: "https://github.com/carya-cmd/witmark-verifier"
+url: "https://carya-cmd.github.io/witmark-verifier/"
+abstract: "Python and JavaScript validators for Witmark evidence records. Check claims against preserved passages, required limits on findings, disclosures and links between revisions."
+keywords:
+  - evidence verification
+  - audit trail
+  - data provenance
+  - reproducible research
+  - AI governance
+  - claim verification

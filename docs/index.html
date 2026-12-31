@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Try Alexandra Cary’s Witmark Verifier. Change a claim, check its evidence and inspect its revision history. Runs in your browser.">
+<meta name="author" content="Alexandra Cary">
+<meta property="og:title" content="Witmark Verifier · Alexandra Cary">
+<meta property="og:description" content="What happens when a report turns 20% less time into 20% lower costs? Test the evidence yourself.">
+<title>Witmark Verifier · Check a claim against its evidence · Alexandra Cary</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<script defer src="witmark.js"></script>
+<script defer src="examples.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="wrap">
+<a href="https://www.witmark.ai/" class="brand"><img src="mark.svg" alt="" width="34" height="34"> Witmark <i>Verifier</i></a>
+<nav><a href="https://www.alexandracary.com/">Alexandra Cary</a><a href="https://github.com/carya-cmd/witmark-verifier">GitHub ↗</a></nav>
+</header>
+<main class="wrap">
+<div class="intro">
+<div class="label">Evidence records &nbsp; / &nbsp; Interactive example</div>
+<h1>Time fell by 20%. <em>Did costs?</em></h1>
+<p>One word changes what a reader might approve. Try it in this fictional supplier report.</p>
+</div>
+<section aria-label="Try the verifier" class="sheet">
+<div class="choices" role="group" aria-label="Choose a record">
+<button data-mode="pilot.v1" aria-pressed="true">Original</button>
+<button data-mode="changed-quote" aria-pressed="false">Change one word</button>
+<button data-mode="missing-limit" aria-pressed="false">Remove the limit</button>
+<button data-mode="pilot.v2" aria-pressed="false">Check the revision</button>
+</div>
+<noscript>Enable JavaScript to run this verifier, or use the Python commands on GitHub.</noscript>
+<div class="split">
+<div class="evidence">
+<h2 class="label">Source passage <span>· Supplier</span></h2>
+<p class="quote" id="source"></p>
+<p id="revised" hidden></p>
+<h2 class="label">Claim in the record</h2>
+<p class="quote" id="claim"></p>
+<h2 class="label">What the evidence cannot establish</h2>
+<p id="limit"></p>
+</div>
+<div class="result" aria-live="polite" aria-atomic="true">
+<h2 class="label">Verification result</h2>
+<div id="verdict">Checking…</div>
+<p id="explain"></p>
+<div id="detail"></div>
+</div>
+</div>
+<div class="bar">
+<details id="raw"><summary>Inspect the JSON</summary><pre id="record"></pre></details>
+<a id="download" download>Save example ↓</a>
+</div>
+</section>
+<section class="below">
+<div>
+<h2>What passed?</h2>
+<p>Witmark checks the record against its own passages and rules. A perfect quotation can still describe a faulty study. Deciding what the evidence justifies remains with the reader.</p>
+<p><a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md">Read the 16 rules ↗</a></p>
+</div>
+<div>
+<h2>Check a local record</h2>
+<p>Choose a Witmark JSON file up to 2 MB. This page reads it in your browser without uploading it. For sensitive records, use the offline copy.</p>
+<label for="file" class="label">Witmark JSON</label>
+<input type="file" accept=".json,application/json" id="file">
+<div id="local" role="status"></div>
+</div>
+</section>
+</main>
+<footer class="wrap"><span>Witmark Verifier 0.2.0 &nbsp; · &nbsp; <a href="https://www.alexandracary.com/">Alexandra Cary</a></span>
+<a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite this software ↗</a></footer>
+</body>
+</html>
