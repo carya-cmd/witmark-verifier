@@ -3,30 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="Try Alexandra Cary’s Witmark Verifier. Change a claim, check its evidence and inspect its revision history. Runs in your browser.">
 <meta name="author" content="Alexandra Cary">
-<meta property="og:title" content="Witmark Verifier · Alexandra Cary">
-<meta property="og:description" content="What happens when a report turns 20% less time into 20% lower costs? Test the evidence yourself.">
+<meta property="og:title" content="Witmark Verifier · Check a claim against its evidence · Alexandra Cary">
+<meta property="og:description" content="Try Alexandra Cary’s Witmark Verifier. Change a claim, check its evidence and inspect its revision history. Runs in your browser.">
 <title>Witmark Verifier · Check a claim against its evidence · Alexandra Cary</title>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <script defer src="witmark.js"></script>
 <script defer src="examples.js"></script>
 <script defer src="app.js"></script>
+<link rel="stylesheet" href="edition.css">
+<link rel="stylesheet" href="reading.css">
+<meta name="theme-color" content="#80242a">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="On Human Modeling · Alexandra Cary">
+<meta property="og:url" content="https://carya-cmd.github.io/witmark-verifier/">
+<meta property="og:image" content="https://carya-cmd.github.io/witmark-verifier/share/index.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Time fell by 20%. Did costs? · Test the same evidence against two different claims. Alexandra Cary, On Human Modeling.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Witmark Verifier · Check a claim against its evidence · Alexandra Cary">
+<meta name="twitter:description" content="Try Alexandra Cary’s Witmark Verifier. Change a claim, check its evidence and inspect its revision history. Runs in your browser.">
+<meta name="twitter:image" content="https://carya-cmd.github.io/witmark-verifier/share/index.png">
+<meta name="twitter:image:alt" content="Time fell by 20%. Did costs? · Test the same evidence against two different claims. Alexandra Cary, On Human Modeling.">
+<link rel="canonical" href="https://carya-cmd.github.io/witmark-verifier/">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Witmark Verifier","@type":"WebApplication","image":"https://carya-cmd.github.io/witmark-verifier/share/index.png","url":"https://carya-cmd.github.io/witmark-verifier/","inLanguage":"en","isAccessibleForFree":true,"author":{"@type":"Person","name":"Alexandra Cary","url":"https://www.alexandracary.com/","sameAs":["https://orcid.org/0009-0008-2399-5510","https://github.com/carya-cmd"]},"description":"Try Alexandra Cary’s Witmark Verifier. Change a claim, check its evidence and inspect its revision history. Runs in your browser.","softwareVersion":"0.2.0","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isBasedOn":"https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md"}</script>
 </head>
 <body>
-<header class="wrap">
-<a href="https://www.witmark.ai/" class="brand"><img src="mark.svg" alt="" width="34" height="34"> Witmark <i>Verifier</i></a>
-<nav><a href="https://www.alexandracary.com/">Alexandra Cary</a><a href="https://github.com/carya-cmd/witmark-verifier">GitHub ↗</a></nav>
+<a class="ohm-skip" href="#main">Skip to content</a>
+<header class="ohm-mast">
+<div class="ohm-imprint">
+<a class="ohm-book" href="index.html">Witmark Verifier</a>
+<a class="ohm-name" href="https://www.alexandracary.com/" rel="author"><span>On Human Modeling</span>Alexandra Cary</a>
+<a class="ohm-ribbon" href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf" title="Download the research profile (PDF)" aria-label="Download the research profile (PDF)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 20h14"/></svg>PDF</a>
+</div>
+<nav class="ohm-contents" aria-label="Witmark Verifier"><a href="#verify">Try it</a><a href="#rules">Rules</a><a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md">Format</a><a href="https://www.witmark.ai/">Witmark</a><a href="https://carya-cmd.github.io/on-human-modeling/explore.html">All projects</a></nav>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 <div class="intro">
 <div class="label">Evidence records &nbsp; / &nbsp; Interactive example</div>
 <h1>Time fell by 20%. <em>Did costs?</em></h1>
 <p>One word changes what a reader might approve. Try it in this fictional supplier report.</p>
 </div>
-<section aria-label="Try the verifier" class="sheet">
+<section aria-label="Try the verifier" class="sheet" id="verify">
 <div class="choices" role="group" aria-label="Choose a record">
 <button data-mode="pilot.v1" aria-pressed="true">Original</button>
 <button data-mode="changed-quote" aria-pressed="false">Change one word</button>
@@ -56,7 +80,7 @@
 <a id="download" download>Save example ↓</a>
 </div>
 </section>
-<section class="below">
+<section class="below" id="rules">
 <div>
 <h2>What passed?</h2>
 <p>Witmark checks the record against its own passages and rules. A perfect quotation can still describe a faulty study. Deciding what the evidence justifies remains with the reader.</p>
@@ -71,7 +95,10 @@
 </div>
 </section>
 </main>
-<footer class="wrap"><span>Witmark Verifier 0.2.0 &nbsp; · &nbsp; <a href="https://www.alexandracary.com/">Alexandra Cary</a></span>
-<a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite this software ↗</a></footer>
+<footer class="ohm-colophon">
+<a class="ohm-title" href="https://carya-cmd.github.io/on-human-modeling/explore.html">Interactive research directory ↗</a>
+<nav class="ohm-shelf" aria-label="Explore the five research projects"><a href="https://carya-cmd.github.io/on-human-modeling/#experiments">Interactive Research Lab</a><a href="https://carya-cmd.github.io/warrant-handoff-benchmark/">Warrant Handoff Benchmark</a><a href="https://carya-cmd.github.io/decision-authority-index/demos.html">Decision Authority Index</a><a href="https://carya-cmd.github.io/judgment-guard/">Judgment Guard</a><a href="index.html">Witmark Verifier</a></nav>
+<div class="ohm-infos"><span>© 2026 <a rel="author" href="https://www.alexandracary.com/">Alexandra Cary</a></span><a href="https://orcid.org/0009-0008-2399-5510">ORCID</a><a href="https://github.com/carya-cmd/witmark-verifier">GitHub ↗</a><a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite this work</a><a href="https://github.com/carya-cmd/witmark-verifier/releases/tag/v0.2.0">Release 0.2.0</a><a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Research profile (PDF)</a></div>
+</footer>
 </body>
 </html>

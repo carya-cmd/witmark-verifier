@@ -1,0 +1,62 @@
+/* On Human Modeling | Alexandra Cary. The typefaces are served with this edition. */
+@font-face{font-family:"OHM Display";font-weight:400;src:url("fonts/libre-caslon-display.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"OHM Text";font-weight:400;src:url("fonts/libre-caslon-text.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"OHM Text";font-weight:400;font-style:italic;src:url("fonts/italic.woff2") format("woff2");font-display:swap}
+.ohm-mast,.ohm-colophon {
+ --ohm-wine:#80242a;--ohm-rule:#b98952;--ohm-ink:#251b16;
+ position:relative;display:block;box-sizing:border-box;isolation:isolate;
+ width:min(91%,1170px);max-width:100%;margin:0 auto;padding:0;
+ border:0;background:transparent;color:var(--ohm-ink);
+ font:normal 500 14px/1.5 system-ui,sans-serif;letter-spacing:normal;text-transform:none;
+}
+.ohm-mast{margin-top:19px}
+.ohm-mast a,.ohm-colophon a{color:inherit;text-decoration:none;text-underline-offset:4px;text-decoration-thickness:1px}
+.ohm-mast a:hover,.ohm-colophon a:hover{color:var(--ohm-wine);text-decoration:underline}
+.ohm-mast a:focus-visible,.ohm-colophon a:focus-visible{outline:3px solid #a25024;outline-offset:4px}
+.ohm-imprint,.ohm-colophon{border-top:1.5px solid var(--ohm-wine);box-shadow:inset 0 2px #fcf8ef,inset 0 3px var(--ohm-rule)}
+.ohm-imprint{display:grid;position:relative;align-items:center;grid-template-columns:1fr auto 1fr;gap:10px;padding:17px 0 13px}
+.ohm-imprint .ohm-book{font:italic 400 clamp(16px,1.55vw,21px)/1.35 "OHM Text",Georgia,serif;justify-self:start;color:var(--ohm-wine)}
+.ohm-mast .ohm-imprint .ohm-name{color:var(--ohm-ink);display:block;justify-self:center;text-align:center;font:400 clamp(41px,3.95vw,56px)/1.02 "OHM Display",Georgia,serif;letter-spacing:-.02em;text-decoration:none}
+.ohm-imprint .ohm-name span,.ohm-colophon .ohm-title{display:block;color:var(--ohm-wine);font:700 11px/1.5 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.235em}
+.ohm-imprint .ohm-name span{margin:0 0 3px;padding-left:.235em}
+.ohm-mast .ohm-imprint .ohm-ribbon{display:flex;flex-flow:column;align-items:center;justify-content:flex-end;position:absolute;right:2%;top:-21px;gap:6px;color:#fffdf5;background:#80242a;font:700 11.5px/1.25 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:0 0 24px;box-sizing:border-box;width:73px;height:105px;clip-path:polygon(0 0,100% 0,100% 100%,50% 85%,0 100%)}
+.ohm-mast .ohm-ribbon svg{display:block;width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ohm-mast .ohm-imprint .ohm-ribbon:is(:hover,:focus-visible){background:#50141a;color:#fff;text-decoration:underline}
+.ohm-mast .ohm-imprint .ohm-ribbon:focus-visible{box-shadow:inset 0 0 0 4px #e9ba81}
+.ohm-mast .ohm-contents,.ohm-colophon .ohm-shelf,.ohm-colophon .ohm-infos{display:flex;align-items:center;justify-content:center;gap:4px clamp(20px,3.2vw,44px);flex-wrap:wrap;position:static;width:100%;margin:0;padding:0;text-align:center;font:550 14px/1.45 system-ui,sans-serif;letter-spacing:.005em;background:none;border:0}
+.ohm-mast .ohm-contents{border-top:1px solid #dccab4;border-bottom:1px solid #80242a;box-shadow:0 2px #fcf8ef,0 3px #b98952}
+.ohm-mast .ohm-contents a,.ohm-colophon .ohm-shelf a,.ohm-colophon .ohm-infos a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 1px;font:inherit;color:inherit}
+.ohm-mast .ohm-contents a:is(:hover,[aria-current="page"]),.ohm-colophon .ohm-shelf a:hover,.ohm-colophon .ohm-infos a:hover{color:var(--ohm-wine);text-decoration:underline}
+.ohm-colophon{margin:42px auto 0;padding:30px 0 26px;text-align:center}
+.ohm-colophon .ohm-title{margin:0 0 8px}
+.ohm-colophon .ohm-shelf{gap:0 clamp(17px,2.3vw,33px);padding:0 0 13px;border-bottom:1px solid #d8bc9e;font:italic 400 clamp(15px,1.35vw,18px)/1.4 "OHM Text",Georgia,serif;color:var(--ohm-ink)}
+.ohm-colophon .ohm-shelf a[aria-current=page]{color:var(--ohm-wine)}
+.ohm-colophon .ohm-infos{padding-top:9px;gap:0 22px;font-size:13px;color:var(--ohm-wine)}
+.ohm-colophon .ohm-infos span{font-weight:400;color:#625041}
+@media(max-width:840px){
+ .ohm-imprint{display:flex;flex-flow:column;justify-content:center;gap:7px;padding:15px 0 11px}
+ .ohm-imprint .ohm-book{order:2;font-size:16px}
+ .ohm-mast .ohm-imprint .ohm-ribbon{height:93px;width:60px}
+ .ohm-mast .ohm-contents{gap:0 clamp(10px,2.6vw,22px);font-size:13px}
+}
+@media(max-width:590px){
+ .ohm-mast{width:92%;margin-top:13px}
+ .ohm-mast .ohm-imprint{gap:6px;padding:13px 0 10px}
+ .ohm-mast .ohm-imprint .ohm-name{font-size:clamp(29px,8.5vw,40px)}
+ .ohm-mast .ohm-imprint .ohm-name span{font-size:9px;letter-spacing:.19em}
+ .ohm-mast .ohm-imprint .ohm-book{font-size:15px}
+ .ohm-mast .ohm-imprint .ohm-ribbon{top:-15px;right:1%;height:70px;width:45px;padding:0 0 17px;font-size:9px;gap:3px}
+ .ohm-mast .ohm-ribbon svg{width:19px;height:19px}
+ .ohm-mast .ohm-contents{gap:0 12px;font-size:clamp(11.5px,3.3vw,13.5px)}
+ .ohm-colophon .ohm-shelf{flex-direction:column}
+ .ohm-colophon .ohm-infos{gap:0 15px}
+ .ohm-colophon .ohm-infos span{width:100%;padding:8px 0 5px}
+}
+@media print{.ohm-mast .ohm-imprint .ohm-ribbon,.ohm-mast .ohm-contents,.ohm-colophon{display:none}.ohm-mast{margin-top:0}}
+.ohm-skip{position:absolute;top:-150px;padding:12px 20px;color:white;background:#53161d;z-index:100}
+.ohm-skip:focus{top:3px;left:5px;color:white}
+@media(max-width:380px){.ohm-mast .ohm-contents{gap:0 6px;font-size:11.5px}}
+@media(max-width:480px){.ohm-mast .ohm-contents{justify-content:space-evenly;column-gap:6px}}
+@media(max-width:365px){.ohm-mast .ohm-contents{column-gap:4px;font-size:11.25px}}
+.ohm-colophon .ohm-title{display:inline-block;padding:5px 0}
+.ohm-contents .ohm-all{color:#80242a}
