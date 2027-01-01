@@ -7,6 +7,8 @@
   <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite v0.2.0</a>
 </p>
 
+[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
 **The number survived. Did the claim?**
 
 A supplier reports a 20% reduction in review **time**. An approval memo cites a 20% reduction in review **costs**. Ten minutes became eight. Payroll could have stayed the same.

@@ -1,0 +1,57 @@
+name: Verify
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Show installed runtime versions
+        run: |
+          python3 --version
+          node --version
+      - name: Verify release checksums
+        run: sha256sum --check --strict --quiet SHA256SUMS
+      - name: Check the example and its revision in both implementations
+        run: |
+          python3 -B -m witmark examples/pilot.v1.json
+          python3 -B -m witmark.chain examples/pilot.v2.json examples/pilot.v1.json
+          node web/cli.js examples/pilot.v1.json
+          node web/cli.js --chain examples/pilot.v2.json examples/pilot.v1.json
+      - name: Require both verifiers to flag the changed quotation and missing limit
+        run: |
+          python3 -B - <<'PY'
+          import json
+          import subprocess
+          import sys
+
+          for name, rule in (("changed-quote", "T8"), ("missing-limit", "T6")):
+              for command in ([sys.executable, "-B", "-m", "witmark", "--json"], ["node", "web/cli.js"]):
+                  run = subprocess.run([*command, f"examples/{name}.json"], capture_output=True, text=True)
+                  if run.returncode != 1 or rule not in {item["rule"] for item in json.loads(run.stdout)["errors"]}:
+                      raise SystemExit(f"{command[0]} did not report {rule} for {name}\n{run.stdout}{run.stderr}")
+                  print(f"{command[0]} reported {rule} for {name} as expected.")
+          PY
+      - name: Run Python conformance cases
+        run: python3 -B conformance/run.py python
+      - name: Run JavaScript conformance cases
+        run: python3 -B conformance/run.py javascript

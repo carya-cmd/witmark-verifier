@@ -1,5 +1,7 @@
 # Witmark Verifier
 
+[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+
 **[Try the interactive example](https://carya-cmd.github.io/witmark-verifier/) · [Read the format](SPEC.md) · [Run 176 test cases](#check-the-verifiers) · [Cite Witmark](CITATION.cff)**
 
 [Alexandra Cary](https://www.alexandracary.com/) · [Witness Mark](https://www.witmark.ai/) · [ORCID](https://orcid.org/0009-0008-2399-5510)
