@@ -1,15 +1,26 @@
 <a href="https://carya-cmd.github.io/witmark-verifier/"><img src="https://raw.githubusercontent.com/carya-cmd/witmark-verifier/main/.github/on-human-modeling.png" width="100%" alt="On Human Modeling · Witmark Verifier by Alexandra Cary. Try the verifier."></a>
 
 <p align="center">
-  <strong><a href="https://carya-cmd.github.io/witmark-verifier/">Try the verifier</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md">Record format</a> &nbsp; · &nbsp;
-  <a href="#check-the-verifiers">Run the tests</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite v0.2.0</a> &nbsp; · &nbsp;
-  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md"><img src="https://raw.githubusercontent.com/carya-cmd/witmark-verifier/main/.github/badges/source.svg" alt="Witmark record format specification 0.2" height="21"></a>
+  <a href="https://orcid.org/0009-0008-2399-5510"><img src="https://raw.githubusercontent.com/carya-cmd/witmark-verifier/main/.github/badges/author.svg" alt="Alexandra Cary · ORCID 0009-0008-2399-5510" height="21"></a>
+  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/README.md#cite-and-reuse"><img src="https://raw.githubusercontent.com/carya-cmd/witmark-verifier/main/.github/badges/terms.svg" alt="Apache 2.0 for code and examples, CC BY 4.0 for the specification" height="21"></a>
+  <a href="https://github.com/carya-cmd/witmark-verifier/releases/tag/v0.2.0"><img src="https://raw.githubusercontent.com/carya-cmd/witmark-verifier/main/.github/badges/version.svg" alt="Latest published release v0.2.0" height="21"></a>
+  <a href="https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml"><img src="https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main" alt="Verification status on main" height="21"></a>
 </p>
 
-[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+**Try it in 30 seconds** · [Try the quotation check](https://carya-cmd.github.io/witmark-verifier/) · [One-page guide](https://carya-cmd.github.io/on-human-modeling/guide.html) · [Cite v0.2.0](https://github.com/carya-cmd/witmark-verifier/blob/v0.2.0/CITATION.cff)
+
+Change review time to review costs. Which part of the evidence record fails?
+
+From the project root with Python 3.11+, check 176 conformance cases offline.
+
+```sh
+python3 -B conformance/run.py python
+```
+
+[Expected results](https://github.com/carya-cmd/carya-cmd/blob/main/REPLICATION.md#reproduce-a-result) · [Checksums](https://github.com/carya-cmd/witmark-verifier/blob/main/SHA256SUMS) · [Interactive Research Lab](https://carya-cmd.github.io/on-human-modeling/)
+
+**Topics** · Source verification · evidence transfer · AI accountability · data provenance
 
 **The number survived. Did the claim?**
 
@@ -67,6 +78,17 @@ Cary, Alexandra (2026). *[Witmark Verifier](https://github.com/carya-cmd/witmark
 The code and examples use [Apache 2.0](https://github.com/carya-cmd/witmark-verifier/blob/main/LICENSE). The record format specification uses [CC BY 4.0](https://github.com/carya-cmd/witmark-verifier/blob/main/LICENSE-SPEC). See the [attribution notice](https://github.com/carya-cmd/witmark-verifier/blob/main/NOTICE).
 
 [Report a discrepancy](https://github.com/carya-cmd/witmark-verifier/issues/new) with the version, runtime, rule and a minimal fictional example. Keep confidential records and source documents out of public issues.
+
+<p align="center">
+  <strong><a href="https://carya-cmd.github.io/witmark-verifier/">Try the verifier</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md">Record format</a> &nbsp; · &nbsp;
+  <a href="#check-the-verifiers">Run the tests</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite v0.2.0</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
+</p>
+
+[All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 ---
 
