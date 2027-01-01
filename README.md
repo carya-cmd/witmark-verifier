@@ -6,7 +6,7 @@
 
 **[Try the interactive example](https://carya-cmd.github.io/witmark-verifier/) · [Read the format](SPEC.md) · [Run 176 test cases](#check-the-verifiers) · [Cite Witmark](CITATION.cff)**
 
-[Alexandra Cary](https://www.alexandracary.com/) · [Witness Mark](https://www.witmark.ai/) · [ORCID](https://orcid.org/0009-0008-2399-5510)
+[Alexandra Cary](https://www.alexandracary.com/) · [Witness Mark](https://www.witmark.ai/) · [ORCID](https://orcid.org/0009-0008-2399-5510) · [OpenAlex](https://openalex.org/authors/A5159573497)
 
 A supplier reports a 20% reduction in review **time**. An approval memo quotes a 20% reduction in review **costs**. The number survived. The evidence for spending the money did not.
 
