@@ -1,6 +1,8 @@
 # Witmark Verifier
 
-[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![On Human Modeling · Witmark Verifier by Alexandra Cary](.github/on-human-modeling.png)](https://carya-cmd.github.io/on-human-modeling/github-research-profile.html)
+
+[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **[Try the interactive example](https://carya-cmd.github.io/witmark-verifier/) · [Read the format](SPEC.md) · [Run 176 test cases](#check-the-verifiers) · [Cite Witmark](CITATION.cff)**
 

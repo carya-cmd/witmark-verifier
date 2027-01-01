@@ -4,10 +4,12 @@
   <strong><a href="https://carya-cmd.github.io/witmark-verifier/">Try the verifier</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md">Record format</a> &nbsp; · &nbsp;
   <a href="#check-the-verifiers">Run the tests</a> &nbsp; · &nbsp;
-  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite v0.2.0</a>
+  <a href="https://github.com/carya-cmd/witmark-verifier/blob/main/CITATION.cff">Cite v0.2.0</a> &nbsp; · &nbsp;
+  <a href="https://carya-cmd.github.io/on-human-modeling/github-research-profile.html">Interactive profile</a> &nbsp; · &nbsp;
+  <a href="https://github.com/carya-cmd/carya-cmd/raw/main/Alexandra_Cary_GitHub_Research_Profile.pdf">Profile PDF</a>
 </p>
 
-[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods and authorship](https://github.com/carya-cmd/carya-cmd/blob/main/METHODOLOGY.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
+[![Verify witmark-verifier](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/carya-cmd/witmark-verifier/actions/workflows/verify.yml) &nbsp; [All 19 experiments and demos](https://carya-cmd.github.io/on-human-modeling/explore.html) · [Research methods](https://github.com/carya-cmd/witmark-verifier/blob/main/SPEC.md) · [Find a paper’s demo](https://github.com/carya-cmd/carya-cmd/blob/main/zenodo/DEMOS.md)
 
 **The number survived. Did the claim?**
 
